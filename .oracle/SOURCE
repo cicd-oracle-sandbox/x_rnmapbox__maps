@@ -1,0 +1,4 @@
+upstream: https://github.com/rnmapbox/maps
+commit: f02b7dd72e0d1d9abb81a172594682d5ebe0c288
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
